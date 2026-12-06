@@ -3,15 +3,6 @@
 ## 📌 Project Overview
 An interactive Power BI dashboard designed to analyze employee attrition, workforce demographics, and compensation trends across departments to support HR retention strategies.
 
-## 📊 Dashboard Preview
-### Overall Workforce Overview
-![Overall Dashboard](Images/overview.png)
-
-### Department-Specific Views
-![HR Department](Images/hr_dept.png)
-![IT Department](Images/it_dept.png)
-![Sales Department](Images/sales_dept.png)
-
 ## 🎯 Key KPIs & Metrics
 - **Total Employees:** 1,419
 - **Active Employees:** 1,186
@@ -25,6 +16,11 @@ An interactive Power BI dashboard designed to analyze employee attrition, workfo
 - **Departmental Turnover:** **Operations** accounts for the highest share of total attrition (**36.08%**), followed by **Administration (28.61%)** and **Sales (14.59%)**.
 - **Salary Slab Impact:** Attrition is highest in the **6–10 LPA** (74 exits) and **0–3 LPA** (61 exits) brackets, indicating potential mid-level stagnation and entry-level turnover.
 - **Departmental Hotspot:** The **Human Resources** department exhibits a disproportionately high internal attrition rate of **57.1%** (8 out of 14 employees).
+
+## 📂 Repository Structure
+- `Dataset/` — Contains the raw HR Analytics CSV dataset (`HR_Analytics-4.csv`).
+- `Power bi files/` — Contains the Power BI Desktop project file (`.pbix`).
+- `Images/` — Contains dashboard screenshots across department views.
 
 ## 🛠️ Tools & Features Used
 - **Power BI Desktop:** Data modeling, interactive slicers (Department & Age Group), and custom dark-mode UI design.
